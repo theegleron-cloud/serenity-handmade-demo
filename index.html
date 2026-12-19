@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Serenity Handmade Shop — Sample Demo</title><meta name="description" content="Sample demo shop, custom order form and private order board for Serenity Handmade Shop."><meta property="og:title" content="Serenity Handmade Shop — Sample Demo"><meta property="og:description" content="Sample data only. Reply YES to set this up for real orders.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#3e2f26;background:#fbf6ef}button,input,select,textarea{font:inherit}
+.hero{min-height:92vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:44px;padding:48px 7vw;background:radial-gradient(circle at 12% 18%,#ead9c2,transparent 38%),radial-gradient(circle at 88% 82%,#dcc7ae,transparent 34%),linear-gradient(135deg,#fbf6ef,#f1e4d3)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-family:Arial,sans-serif;font-size:12px;color:#8a6844;font-weight:700}
+h1{font-size:clamp(46px,7vw,88px);line-height:.98;margin:14px 0;color:#3e2f26}h1 em{color:#9a6b43}
+.lead{font-size:20px;line-height:1.65;color:#6d5847;max-width:620px}.btn{border:0;border-radius:999px;padding:15px 26px;background:#3e2f26;color:#fff;cursor:pointer;font-family:Arial,sans-serif;font-weight:700}.btn.alt{background:#fffdf9;color:#3e2f26;border:1px solid #ddc9ae}
+.sample{display:inline-block;background:#fffdf9;border:1px solid #ddc9ae;border-radius:999px;padding:8px 14px;font-family:Arial,sans-serif;font-weight:700;color:#7c5735}
+.heroart{min-height:68vh;border-radius:36px;background:linear-gradient(160deg,#8a6844,#c8a87e 45%,#efe0cb);box-shadow:0 30px 70px #6b4a2a33;display:flex;align-items:flex-end;padding:34px;color:#fffdf9}
+.heroart div{background:#3e2f26cc;border-radius:24px;padding:24px;font-size:19px;line-height:1.6}
+section{padding:72px 7vw}h2{font-size:42px;margin:0 0 12px}.sub{color:#755f4d;font-size:18px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}.card{background:#fffdf9;border:1px solid #ead9c2;border-radius:26px;overflow:hidden;box-shadow:0 16px 40px #6b4a2a14}
+.cardart{height:210px;display:flex;align-items:center;justify-content:center;font-size:54px;color:#fffdf9}.a1{background:linear-gradient(140deg,#a67c52,#d9bd97)}.a2{background:linear-gradient(140deg,#7d8b6f,#b9c4a8)}.a3{background:linear-gradient(140deg,#b08968,#e6ccb2)}
+.card div.body{padding:22px}.tag{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#9a6b43;font-weight:700}
+.formwrap{display:grid;grid-template-columns:1fr 1fr;gap:34px;background:#3e2f26;color:#fff;border-radius:36px;padding:42px}.formwrap .sub{color:#e8d8c4}
+label{display:block;font-family:Arial,sans-serif;font-size:13px;font-weight:700;margin:16px 0 7px}input,select,textarea{width:100%;padding:13px 15px;border-radius:14px;border:1px solid #ffffff33;background:#ffffff14;color:#fff}select option{color:#222}
+.summary{background:#fffdf9;color:#3e2f26;border-radius:24px;padding:26px;line-height:1.7;white-space:pre-wrap;min-height:260px}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}.col{background:#f4e9da;border-radius:24px;padding:18px;min-height:300px}.col h3{font-family:Arial,sans-serif;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.order{background:#fffdf9;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 8px 24px #6b4a2a14}.order button{margin-top:10px;border:0;border-radius:999px;padding:8px 13px;background:#ead9c2;cursor:pointer;font-family:Arial,sans-serif;font-weight:700}
+footer{padding:38px 7vw;text-align:center;color:#755f4d}.cta{background:#3e2f26;color:#fff;border-radius:28px;padding:34px;font-family:Arial,sans-serif;line-height:1.7}.cta b{font-size:24px}.private{border:3px dashed #9a6b43;border-radius:28px;margin:0 7vw 40px;padding:34px;background:#fffdf9}.err{color:#f0c9a8;font-family:Arial,sans-serif;font-weight:700}
+@media(max-width:850px){.hero,.formwrap{grid-template-columns:1fr}.grid,.board{grid-template-columns:1fr}.heroart{min-height:44vh}}
+</style></head><body>
+<header class="hero"><div><p class="eyebrow">Handmade with care 🤎</p><span class="sample">SAMPLE DEMO — sample listings &amp; orders only</span><h1>Serenity <em>Handmade</em> Shop</h1>
+<p class="lead">A calm little shop page for handmade pieces made to order — browse the pieces, send a custom request, and keep every order organized in one place.</p>
+<p><button class="btn" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">Start an order request</button>
+<button class="btn alt" onclick="document.getElementById('pieces').scrollIntoView({behavior:'smooth'})">See the pieces</button></p>
+<p class="sub">🤎 Made to order &nbsp;·&nbsp; 🤎 Custom requests welcome &nbsp;·&nbsp; 🤎 Sample listings to replace with your real pieces</p></div>
+<div class="heroart"><div><strong>Your real photos go here.</strong><br>This sample uses plain color panels on purpose, so nothing here pretends to be your work. In the real version, this space shows your own handmade pieces.</div></div></header>
+
+<section id="pieces"><p class="eyebrow">Sample listings</p><h2>Choose a piece</h2><p class="sub">Tap a piece and it fills your order form below. These are example listings only — your real pieces, options and prices replace them.</p>
+<div class="grid">
+<article class="card"><div class="cardart a1">✿</div><div class="body"><span class="tag">Made to order</span><h3>Sample: Handmade Favorite</h3><p>Example listing — replace with your real piece, photo, options and price.</p><button class="btn" onclick="pick('Sample: Handmade Favorite')">Order this</button></div></article>
+<article class="card"><div class="cardart a2">❀</div><div class="body"><span class="tag">Custom request</span><h3>Sample: Custom Piece</h3><p>Example listing — replace with your real custom option, colors and price.</p><button class="btn" onclick="pick('Sample: Custom Piece')">Order this</button></div></article>
+<article class="card"><div class="cardart a3">✦</div><div class="body"><span class="tag">Gift-ready</span><h3>Sample: Gift Set</h3><p>Example listing — replace with your real gift set, photo and price.</p><button class="btn" onclick="pick('Sample: Gift Set')">Order this</button></div></article>
+</div></section>
+
+<section id="order"><div class="formwrap"><div><p class="eyebrow" style="color:#e6c9a3">Order request</p><h2>Tell Serenity what you would love</h2>
+<p class="sub">Pick a piece, add your details, and your request summary appears ready to send — nothing gets lost in messages.</p>
+<label>Your name *</label><input id="name" placeholder="e.g. Sara" required><label>Your email or WhatsApp *</label><input id="contact" placeholder="So Serenity can reply" required>
+<label>Piece</label><select id="piece"><option>Sample: Handmade Favorite</option><option>Sample: Custom Piece</option><option>Sample: Gift Set</option><option>Something completely custom</option></select>
+<label>Preferred colors / style</label><input id="style" placeholder="e.g. warm browns, cream, simple">
+<label>Quantity *</label><input id="qty" type="number" min="1" value="1">
+<label>Needed by</label><input id="date" type="date">
+<label>Details</label><textarea id="details" rows="3" placeholder="Size, occasion, gift note, inspiration..."></textarea>
+<p class="err" id="err"></p><p><button class="btn" style="background:#9a6b43" onclick="makeSummary()">Create my request</button></p></div>
+<div><label style="margin-top:0">Your request summary</label><div class="summary" id="summary">Your request will appear here…</div>
+<p><button class="btn alt" onclick="copySummary()">Copy request</button></p><p class="sub" id="copied"></p></div></div></section>
+
+<section class="private"><p class="eyebrow">Private sample — for the shop owner only</p><h2>Private order board (sample)</h2><p class="sub">In the real version this board is private for you only and is not shown to customers. Sample names and orders below — use the button on a card to move it along, so every order stays organized from request to done.</p>
+<div class="board" id="board"></div></section>
+<section><div class="cta"><b>Like this sample?</b><br>Reply <strong>YES</strong> in our chat and I will set this up with your real pieces, photos, prices and order process. This is just a demo with sample data — whatever kind or style you want, we will make it for you.<br><br><strong>Price &amp; process:</strong> normally $200–$500. For my first 5 customers, any website or automation workflow is <strong>$20 only</strong>, with a free demo first. Ordering is through Fiverr, and Fiverr holds the payment until you receive the work and are satisfied. After you reply YES, I will confirm the exact scope and send the Fiverr custom offer.</div></section>
+<footer>Serenity Handmade Shop · Handmade with care 🤎 · Sample demo — sample listings and orders only</footer>
+<script>
+function pick(p){document.getElementById('piece').value=p;document.getElementById('order').scrollIntoView({behavior:'smooth'})}
+function valid(){const v=id=>document.getElementById(id).value.trim();let e='';if(!v('name'))e='Please add your name.';else if(!v('contact'))e='Please add your email or WhatsApp so Serenity can reply.';else if(!(parseInt(v('qty'))>=1))e='Quantity must be at least 1.';document.getElementById('err').textContent=e;return !e}
+function live(){if(!valid()){document.getElementById('summary').textContent='Complete the required fields and your request summary will appear here.';return}const v=id=>document.getElementById(id).value.trim();document.getElementById('summary').textContent=`Hello Serenity Handmade Shop! I would love to place an order 🤎\n\nName: ${v('name')}\nContact: ${v('contact')}\nPiece: ${v('piece')}\nColors / style: ${v('style')||'—'}\nQuantity: ${v('qty')}\nNeeded by: ${v('date')||'Flexible'}\nDetails: ${v('details')||'—'}\n\nPlease let me know the next steps. Thank you!`}
+function makeSummary(){live();if(valid())document.getElementById('summary').scrollIntoView({behavior:'smooth',block:'center'})}
+['name','contact','piece','style','qty','date','details'].forEach(id=>document.getElementById(id).addEventListener('input',live));
+function copySummary(){if(!valid()){document.getElementById('copied').textContent='Please complete the required fields first.';return}live();navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('summary').textContent);document.getElementById('copied').textContent='Copied — paste it into your chat with Serenity Handmade Shop.'}
+const stages=['New request','Making','Ready to send','Done'];
+let orders=[['Sample: Sara','Handmade favorite · warm browns',0],['Sample: Mina','Custom piece · cream',1],['Sample: Areeba','Gift set · sage tones',2],['Sample: Hana','Custom piece · simple style',3]];
+function render(){const b=document.getElementById('board');b.innerHTML='';
+stages.forEach((s,i)=>{const col=document.createElement('div');col.className='col';col.innerHTML=`<h3>${s}</h3>`;
+orders.filter(o=>o[2]===i).forEach(o=>{const d=document.createElement('div');d.className='order';d.innerHTML=`<strong>${o[0]}</strong><br>${o[1]}`+(i<3?`<br><button>Move to ${stages[i+1]} →</button>`:'<br>🤎 Complete');
+const btn=d.querySelector('button');if(btn)btn.onclick=()=>{o[2]++;render()};col.appendChild(d)});b.appendChild(col)})}
+render();
+</script></body></html>
